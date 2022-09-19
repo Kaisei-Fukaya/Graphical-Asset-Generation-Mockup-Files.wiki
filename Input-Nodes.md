@@ -1,4 +1,3 @@
-# Inputs
 Input nodes allow for external data to be provided to the graph, either for training nodes that use machine-learning models, or providing inputs during generation.
 
 ### Image Input
