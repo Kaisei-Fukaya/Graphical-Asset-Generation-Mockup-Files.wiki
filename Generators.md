@@ -22,6 +22,15 @@ The Mesh from Photo node produces textured meshes from photographic images.<br/>
 
 ## Mesh from Sketch
 
+The Mesh from Photo node produces meshes from hand-drawn images.<br/>
+-The "Input Type" can be switched between "Single-view" and "Multi-view".<br/>
+-When set to "Single-view" a single sketch input is required.<br/>
+-When set to "Multi-view" four sketch inputs are required, with each representing a subject at different viewing angles. This results in higher quality outputs.<br/>
+-Different machine-learning models can be selected from the "Models" dropdown.<br/>
+-These models specialise in specific types of asset so it is important to pick the correct one for the task.<br/>
+
+![image](https://user-images.githubusercontent.com/32553821/191212544-a766ffb1-486f-4eaf-b6da-c0b54e122266.png)
+
 ## Interpolator 3D
 
 ## Style Transfer 2D
