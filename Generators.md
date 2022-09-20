@@ -1,4 +1,8 @@
+Generator nodes produce new assets by interpreting inputs.
+
 ## Image from Text
+The Image from Text node produces bitmap images based on provided text prompts.<br/>
+-
 
 ## Mesh from Photo
 
