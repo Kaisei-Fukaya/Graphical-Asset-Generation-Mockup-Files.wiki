@@ -34,3 +34,11 @@ Provides Text inputs via the provided file path, expects ".txt" format.<br/>
 -When set to "Plain-text", input is provided via a text box within the node itself.
 
 ![image](https://user-images.githubusercontent.com/32553821/191113218-df7db0ae-4856-4144-b380-35ecf5dc16af.png)
+
+
+### Number Input
+Provides a number input.<br/>
+-When set to "Provide Value", the node will always output the value provided.<br/>
+-When set to "Randomised", the node will output random values between the minimum and maximum values provided.<br/>
+
+![image](https://user-images.githubusercontent.com/32553821/191223436-c40f3a6e-9796-4cf7-b408-11f6516d52ea.png)
