@@ -50,5 +50,11 @@ The Style Transfer 2D node generates an image by combining the content and style
 
 ## Style Transfer 3D
 
+The Style Transfer 3D node generates a textured mesh by combining the content and style of two different textured mesh inputs.
+-Different machine-learning models can be selected from the "Models" dropdown.<br/>
+-For example models may be similar to [this](https://nv-tlabs.github.io/3DStyleNet/).<br/>
+
+![image](https://user-images.githubusercontent.com/32553821/191237971-9ea4557e-ce39-4665-a342-b856499b152f.png)
+
 ## Object Distributor
 
