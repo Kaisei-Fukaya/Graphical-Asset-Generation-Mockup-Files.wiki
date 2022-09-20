@@ -33,7 +33,20 @@ The Mesh from Photo node produces meshes from hand-drawn images.<br/>
 
 ## Interpolator 3D
 
+The Interpolator 3D node generates a new textured mesh based on two provided textured meshes.<br/>
+-Different machine-learning models can be selected from the "Models" dropdown.<br/>
+-These models specialise in specific types of asset so it is important to pick the correct one for the task.<br/>
+-A slider determines the similarity of the output asset to either input. By default this is in the middle, meaning that outputs will have "equal" similarity to both inputs.<br/>
+
+![image](https://user-images.githubusercontent.com/32553821/191226297-cddc131a-959a-4f18-bee9-feab6a09c5f9.png)
+
 ## Style Transfer 2D
+
+The Style Transfer 2D node generates an image by combining the content and style of two different bitmap inputs.
+-Different machine-learning models can be selected from the "Models" dropdown.<br/>
+-For example models may be similar to [this](https://github.com/jcjohnson/neural-style#neural-style).<br/>
+
+![image](https://user-images.githubusercontent.com/32553821/191234739-ebb055a4-e2dd-42fd-9f15-ac5f27671501.png)
 
 ## Style Transfer 3D
 
