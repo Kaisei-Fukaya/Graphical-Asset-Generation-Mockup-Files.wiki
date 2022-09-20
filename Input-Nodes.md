@@ -18,7 +18,7 @@ Provides Mesh inputs via the provided file path, expects ".obj" or ".fbx" format
 
 
 ### Textured Mesh Input
-Provides Textured Mesh inputs via the provided file path, expects ".fbx" format.<br/>
+Provides Textured Mesh inputs via the provided file path, expects ".fbx" format or Unity prefabs.<br/>
 -When set to "Single", the node will expect a path to a single file.<br/>
 -When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
 -When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
