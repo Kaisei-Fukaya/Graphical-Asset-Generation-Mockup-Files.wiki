@@ -1,10 +1,9 @@
-Node documentation
-***
+# Node documentation
+This documentation aims to explain how to use each node, as well as how they may work in a real system.
 
-Inputs
+Nodes can be found by category below:
 
-Generators
-
-Converters
-
-Utilities
+* [[Inputs]]
+* [[Generators]]
+* [[Converters]]
+* [[Utilities]]
