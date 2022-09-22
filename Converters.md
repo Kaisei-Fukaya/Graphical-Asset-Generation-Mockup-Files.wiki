@@ -1,3 +1,4 @@
+Converter nodes aim to provide a one-to-one conversion of data from one format to another.
 
 ## Bitmap to Vector
 
