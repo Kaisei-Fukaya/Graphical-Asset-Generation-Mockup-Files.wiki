@@ -6,7 +6,9 @@ The Image from Text node produces bitmap images based on provided text prompts.<
 -Different machine-learning models can be selected from the "Models" dropdown.<br/>
 -For example models may be similar to [DALL·E 2](https://openai.com/dall-e-2/) or [Stable Diffusion](https://github.com/CompVis/stable-diffusion)
 
-![image](https://user-images.githubusercontent.com/32553821/191208868-69091ab3-6195-4965-a592-d88b80dc3487.png)
+| Graph view | Inspector view |
+| ---------- | -------------- |
+|![image](https://user-images.githubusercontent.com/32553821/191208868-69091ab3-6195-4965-a592-d88b80dc3487.png)|![image](https://user-images.githubusercontent.com/32553821/191712989-325d998f-c573-41e8-879a-651a4e782138.png)|
 
 
 ## Mesh from Photo
