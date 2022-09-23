@@ -2,9 +2,9 @@ Input nodes allow for external data to be provided to the graph, either for trai
 
 ### Image Input
 Provides Bitmap inputs via the provided file path, expects ".bmp", ".png" or ".jpg" formats.<br/>
--When set to "Single", the node will expect a path to a single file.<br/>
--When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
--When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
+* When set to "Single", the node will expect a path to a single file.<br/>
+* When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
+* When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
 
 | Graph view | Inspector view |
 | ---------- | -------------- |
@@ -12,9 +12,9 @@ Provides Bitmap inputs via the provided file path, expects ".bmp", ".png" or ".j
 
 ### Mesh Input
 Provides Mesh inputs via the provided file path, expects ".obj" or ".fbx" formats.<br/>
--When set to "Single", the node will expect a path to a single file.<br/>
--When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
--When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
+* When set to "Single", the node will expect a path to a single file.<br/>
+* When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
+* When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
 
 | Graph view | Inspector view |
 | ---------- | -------------- |
@@ -23,9 +23,9 @@ Provides Mesh inputs via the provided file path, expects ".obj" or ".fbx" format
 
 ### Textured Mesh Input
 Provides Textured Mesh inputs via the provided file path, expects ".fbx" format or Unity prefabs.<br/>
--When set to "Single", the node will expect a path to a single file.<br/>
--When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
--When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
+* When set to "Single", the node will expect a path to a single file.<br/>
+* When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
+* When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.
 
 | Graph view | Inspector view |
 | ---------- | -------------- |
@@ -35,10 +35,10 @@ Provides Textured Mesh inputs via the provided file path, expects ".fbx" format 
 
 ### Text Input
 Provides Text inputs via the provided file path, expects ".txt" format.<br/>
--When set to "Single", the node will expect a path to a single file.<br/>
--When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
--When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.<br/>
--When set to "Plain-text", input is provided via a text box within the node itself.
+* When set to "Single", the node will expect a path to a single file.<br/>
+* When set to "Batch", the node will take a path to a folder containing multiple files.<br/>
+* When "Batch" mode is used the system will iterate through the contents of the folder at each generation step, looping back to the start when all files have been used.<br/>
+* When set to "Plain-text", input is provided via a text box within the node itself.
 
 | Graph view | Inspector view |
 | ---------- | -------------- |
@@ -47,8 +47,8 @@ Provides Text inputs via the provided file path, expects ".txt" format.<br/>
 
 ### Number Input
 Provides a number input.<br/>
--When set to "Provide Value", the node will always output the value provided.<br/>
--When set to "Randomised", the node will output random values between the minimum and maximum values provided.<br/>
+* When set to "Provide Value", the node will always output the value provided.<br/>
+* When set to "Randomised", the node will output random values between the minimum and maximum values provided.<br/>
 
 | Graph view | Inspector view |
 | ---------- | -------------- |
