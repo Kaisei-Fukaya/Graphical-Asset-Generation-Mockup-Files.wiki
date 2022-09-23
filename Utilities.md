@@ -2,8 +2,8 @@
 ## Labeller
 
 The Labeller node allows you to add additional information to the data that passes through it. Certain generator nodes can interpret this data when in training mode to facilitate learning.<br/>
--The input dropdown allows for the data type to be selected.<br/>
--Label data can be added via the file picker, though the specifics of this data, and how it is created are not yet defined.<br/>
+* The input dropdown allows for the data type to be selected.<br/>
+* Label data can be added via the file picker, though the specifics of this data, and how it is created are not yet defined.<br/>
 
 | Graph view | Inspector view |
 | ---------- | -------------- |
